@@ -2,8 +2,16 @@
 
 ### Drag and Drop
 
+Example: Find salary for all software engineers. Drag the Excel sheet, and type CTRL+F to find "Software engineer".
+
 [Screencast from 2025-12-06 11-36-38.webm](https://github.com/user-attachments/assets/eb5c665c-ee25-4444-914d-b8a5dfbbe726)
+
+## Explore
 
 ### Explore column distributions
 
 [column_distribution.webm](https://github.com/user-attachments/assets/6b02d3f3-cda3-4bee-9a74-7cffa268a533)
+
+### Identify candidate keys and functional dependencies
+
+[identify_candidate_keys_and_functional_dependencies.webm](https://github.com/user-attachments/assets/c7b166cc-ba15-4f84-bbd4-f225dc107c14)
