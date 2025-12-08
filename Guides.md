@@ -15,3 +15,9 @@ Example: Find salary for all software engineers. Drag the Excel sheet, and type 
 ### Identify candidate keys and functional dependencies
 
 [identify_candidate_keys_and_functional_dependencies.webm](https://github.com/user-attachments/assets/c7b166cc-ba15-4f84-bbd4-f225dc107c14)
+
+
+### Analyze column importance
+
+[analyze_importance.webm](https://github.com/user-attachments/assets/84998b61-0bae-4c66-9ac5-8e21a7818b55)
+
