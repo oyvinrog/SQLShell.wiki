@@ -21,3 +21,11 @@ Example: Find salary for all software engineers. Drag the Excel sheet, and type 
 
 [analyze_importance.webm](https://github.com/user-attachments/assets/84998b61-0bae-4c66-9ac5-8e21a7818b55)
 
+
+### Discover classification rules
+
+Discover simple classification rules like ('if weather is rainy, then stock goes down').
+
+[discover_classification_rules.webm](https://github.com/user-attachments/assets/c6d64eb3-1427-4bdb-943e-1b27a38a1a3e)
+
+
