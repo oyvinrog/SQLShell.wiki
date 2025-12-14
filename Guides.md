@@ -28,4 +28,11 @@ Discover simple classification rules like ('if weather is rainy, then stock goes
 
 [discover_classification_rules.webm](https://github.com/user-attachments/assets/c6d64eb3-1427-4bdb-943e-1b27a38a1a3e)
 
+## Generate Code
+
+Join multiple tables automatically. In the current version, we assume you follow certain naming conventions like using `{name}_id`. I.e. you can easily join customer to customer_group if customer_group_id is in both tables.
+
+[join_multiple_tables.webm](https://github.com/user-attachments/assets/83fda793-8ef3-44cf-b0b2-08b40feedb01)
+
+
 
