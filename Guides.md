@@ -1,16 +1,49 @@
+This page contains short, task-focused guides that demonstrate how to use SQLShell effectively for exploring and querying tabular data.  
+Each guide is centered around a concrete workflow and includes short demo videos where relevant.
+
+
 ## Basic Functionality
 
-### Drag and Drop
+## Drag and Drop Files
+
+SQLShell supports dragging files directly into the interface to load them as tables.
+
+This guide demonstrates how to:
+- Drag a CSV file into SQLShell
+- Automatically create a table from the file
+- Start querying the data immediately
 
 Example: Find salary for all software engineers. Drag the Excel sheet, and type CTRL+F to find "Software engineer".
 
 [Screencast from 2025-12-06 11-36-38.webm](https://github.com/user-attachments/assets/eb5c665c-ee25-4444-914d-b8a5dfbbe726)
 
+
+**Try it yourself**
+1. Drag a CSV file into SQLShell.
+2. Confirm the detected table name.
+3. Run a simple query:
+   ```sql
+   SELECT * FROM table_name LIMIT 10;
+
 ## Explore
 
 ### Explore column distributions
 
+Understanding how values are distributed in a column is often the first step in data exploration.
+
+This guide shows how to:
+
+- Inspect value frequencies
+- Identify outliers or dominant categories
+- Quickly assess data quality
+
 [column_distribution.webm](https://github.com/user-attachments/assets/6b02d3f3-cda3-4bee-9a74-7cffa268a533)
+
+Typical use cases
+
+- Checking categorical imbalance
+- Finding unexpected values
+- Spotting data entry issues
 
 ### Identify candidate keys and functional dependencies
 
