@@ -34,5 +34,9 @@ Join multiple tables automatically. In the current version, we assume you follow
 
 [join_multiple_tables.webm](https://github.com/user-attachments/assets/83fda793-8ef3-44cf-b0b2-08b40feedb01)
 
+## Compare Data
 
+Compare two datasets to find exact differences (i.e. compare dataset from test with production)
+
+[compare_data.webm](https://github.com/user-attachments/assets/ce4adb9f-dd84-4723-a1fb-8b71e8dab213)
 
