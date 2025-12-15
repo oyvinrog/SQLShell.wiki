@@ -5,15 +5,15 @@ Each guide focuses on a specific capability and is accompanied by a short demo v
 
 ## Table of Contents
 
-- [[Basic Functionality](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#basic-functionality)](#basic-functionality)
-  - [[Drag and Drop Files](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#drag-and-drop-files)](#drag-and-drop-files)
-- [[Explore](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#explore)](#explore)
-  - [[Explore column distributions](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#explore-column-distributions)](#explore-column-distributions)
-  - [[Identify candidate keys and functional dependencies](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#identify-candidate-keys-and-functional-dependencies)](#identify-candidate-keys-and-functional-dependencies)
-  - [[Analyze column importance](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#analyze-column-importance)](#analyze-column-importance)
-  - [[Discover classification rules](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#discover-classification-rules)](#discover-classification-rules)
-- [[Generate Code](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#generate-code)](#generate-code)
-- [[Compare Data](https://github.com/oyvinrog/SQLShell/wiki/Guides/_edit#compare-data)](#compare-data)
+- [Basic Functionality](Guides#basic-functionality)
+  - [Drag and Drop Files](Guides#drag-and-drop-files)
+- [Explore](Guides#explore)
+  - [Explore column distributions](Guides#explore-column-distributions)
+  - [Identify candidate keys and functional dependencies](Guides#identify-candidate-keys-and-functional-dependencies)
+  - [Analyze column importance](Guides#analyze-column-importance)
+  - [Discover classification rules](Guides#discover-classification-rules)
+- [Generate Code](Guides#generate-code)
+- [Compare Data](Guides#compare-data)
 
 ## Basic Functionality
 
