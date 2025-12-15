@@ -1,6 +1,18 @@
 This page contains short, task-focused guides that demonstrate how to use SQLShell effectively for exploring and querying tabular data.  
 Each guide is centered around a concrete workflow and includes short demo videos where relevant.
 
+## Table of Contents
+
+- [Basic Functionality](#basic-functionality)
+  - [Drag and Drop Files](#drag-and-drop-files)
+- [Explore](#explore)
+  - [Explore column distributions](#explore-column-distributions)
+  - [Identify candidate keys and functional dependencies](#identify-candidate-keys-and-functional-dependencies)
+  - [Analyze column importance](#analyze-column-importance)
+  - [Discover classification rules](#discover-classification-rules)
+- [Generate Code](#generate-code)
+- [Compare Data](#compare-data)
+
 
 ## Basic Functionality
 
